@@ -15,10 +15,9 @@ It's a dynamic form, we can add or remove steps.
 - in my example, I purpose the form with three steps; if you would like to add or remove, It is enough just to update
 the scope :
  
-('
-$scope.steps = [
-     'Step 1 Definition',
-     'Step 2 Translation',
-     'Step 3 Infos'
-   ];)
+`$scope.steps = [`
+     `'Step 1 Definition',`
+     `'Step 2 Translation',`
+     `'Step 3 Infos'`
+   `];`
 
