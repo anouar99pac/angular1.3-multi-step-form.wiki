@@ -1,5 +1,6 @@
-Welcome to the angular1.3-multi-step-form wiki!
-It's a dynamic form, we can add or remove steps.
+Below is Multi-Step-Form, a project developed using Angular 1.3. It is a flexible means that enables the user to edit DOM, to remove or add new steps to your forms.
+
+The following demo shows how the project is used for multi-data binding under Angular.
 
 # Development tools
 - Angular 1.3
